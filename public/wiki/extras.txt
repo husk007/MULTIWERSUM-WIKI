@@ -1,0 +1,503 @@
+Marvel|Spider-Verse|zloczynca|Electro|Max Dillon|Przeciwnik Spider-Mana kontrolujący wyładowania elektryczne.|elektryczność,energia
+Marvel|Spider-Verse|zloczynca|Sandman|Flint Marko|Przestępca, którego ciało składa się z piasku.|piasek,zmiana kształtu
+Marvel|Spider-Verse|zloczynca|Kraven the Hunter|Sergei Kravinoff|Łowca traktujący Spider-Mana jak najtrudniejszą zdobycz.|tropienie,walka
+Marvel|Spider-Verse|zloczynca|Scorpion|Mac Gargan|Wróg Spider-Mana korzystający z pancerza i mechanicznego ogona.|pancerz,ogon
+Marvel|Spider-Verse|zloczynca|Rhino|Aleksei Sytsevich|Niszczycielski przeciwnik o ogromnej sile i odporności.|siła,odporność
+Marvel|Spider-Verse|zloczynca|Lizard|Curt Connors|Naukowiec, którego eksperymenty prowadzą do gadziej przemiany.|regeneracja,siła
+Marvel|Spider-Verse|zloczynca|Chameleon|Dmitri Smerdyakov|Mistrz przebrania i podszywania się pod inne osoby.|kamuflaż,szpiegostwo
+Marvel|Spider-Verse|zloczynca|Tombstone|Lonnie Lincoln|Bezwzględny gangster Nowego Jorku o wzmocnionej skórze.|siła,odporność
+Marvel|Spider-Verse|zloczynca|Hammerhead|Joseph Lorenzini|Gangster obsesyjnie przywiązany do wizerunku starej mafii.|walka,wytrzymałość
+Marvel|Spider-Verse|antybohater|Prowler|Aaron Davis|Wujek Milesa w części ciągłości, używający technologii włamywacza.|technologia,skradanie
+Marvel|Spider-Verse|postac|Madame Web|Cassandra Webb|Jasnowidząca związana z pajęczym multiwersum.|prekognicja,telepatia
+Marvel|Spider-Verse|antybohater|Morbius|Michael Morbius|Naukowiec przemieniony w żywego wampira.|echolokacja,siła
+Marvel|Spider-Verse|zloczynca|Mister Negative|Martin Li|Przestępca łączący wpływy charytatywne z mrocznymi mocami.|energia negatywna
+Marvel|Spider-Verse|zloczynca|Shocker|Herman Schultz|Złodziej wyposażony w rękawice wibrouderzeniowe.|wibracje,technologia
+Marvel|Spider-Verse|zloczynca|Hobgoblin|Roderick Kingsley|Przeciwnik używający technologii i motywów Goblina.|szybowiec,bomby
+Marvel|Spider-Verse|zloczynca|Jackal|Miles Warren|Genetyk odpowiedzialny za eksperymenty z klonowaniem.|genetyka,klonowanie
+Marvel|Spider-Verse|bohater|Spider-Man Noir|Peter Parker|Detektywistyczna, mroczna odmiana Spider-Mana z realiów noir.|pajęcze zdolności,śledztwa
+Marvel|Spider-Verse|bohater|Spider-Man 2211|Max Borne|Spider-Man z dalekiej przyszłości operujący zaawansowaną technologią.|technologia,sieci
+Marvel|Spider-Verse|bohater|Spider-Man UK|Billy Braddock|Brytyjski bohater działający w wieloświatowych drużynach.|siła,pajęcze zdolności
+Marvel|Spider-Verse|antybohater|Agent Venom|Flash Thompson|Żołnierz noszący symbionta w kontrolowanej operacyjnej formie.|symbiont,broń
+Marvel|Spider-Verse|zloczynca|Knull|Knull|Pierwotne kosmiczne bóstwo związane z powstaniem symbiontów.|mrok,symbionty
+Marvel|Spider-Verse|bohater|Anti-Venom|Eddie Brock|Szczególna symbiotyczna postać mająca zdolności oczyszczania.|symbiont,leczenie
+Marvel|Spider-Verse|zloczynca|Scream|Donna Diego|Jedna z symbiontycznych postaci powstałych po eksperymentach fundacji Life.|symbiont,regeneracja
+Marvel|Spider-Verse|zloczynca|Morlan|Morlun|Międzywymiarowy łowca osób obdarzonych pajęczymi mocami.|siła,pochłanianie energii
+Marvel|Spider-Verse|bohater|Spider-Boy|Bailey Briggs|Młody bohater związany z pajęczą rodziną Marvela.|zwinność,pajęcze zdolności
+Marvel|Avengers|bohater|War Machine|James Rhodes|Przyjaciel Tony'ego Starka korzystający z ciężko uzbrojonej zbroi.|pancerz,lot,broń
+Marvel|Avengers|postac|Pepper Potts|Virginia Potts|Współpracowniczka i partnerka Starka; w części wersji używa pancerza Rescue.|zarządzanie,technologia
+Marvel|Avengers|postac|Happy Hogan|Harold Hogan|Współpracownik i przyjaciel Tony'ego Starka.|ochrona,logistyka
+Marvel|Avengers|postac|Maria Hill|Maria Hill|Agentka i dyrektorka S.H.I.E.L.D. w różnych historiach.|szpiegostwo,dowodzenie
+Marvel|Avengers|postac|Nick Fury|Nicholas Fury|Wieloletni szef tajnych operacji S.H.I.E.L.D.|szpiegostwo,strategia
+Marvel|Avengers|postac|Phil Coulson|Phil Coulson|Agent S.H.I.E.L.D. o ważnej roli w adaptacjach ekranowych.|wywiad,strategia
+Marvel|Avengers|antybohater|Yelena Belova|Yelena Belova|Szpieg i zabójczyni wychowana w programie Czerwonej Komnaty.|infiltracja,walka
+Marvel|Avengers|zloczynca|Taskmaster|Tony Masters|Najemnik potrafiący odtwarzać ruchy przeciwników.|pamięć mięśniowa,walka
+Marvel|Avengers|antybohater|U.S. Agent|John Walker|Żołnierz, który na pewnym etapie przejmuje tarczę Kapitana Ameryki.|siła,tarcza
+Marvel|Avengers|postac|Valentina Allegra de Fontaine|Valentina Allegra de Fontaine|Wpływowa postać wywiadu i tajnych operacji.|strategia,szpiegostwo
+Marvel|Avengers|antybohater|Sentry|Robert Reynolds|Bohater o ogromnej mocy powiązany z mroczną osobowością Void.|lot,siła,energia
+Marvel|Avengers|antybohater|Moon Knight|Marc Spector|Mściciel związany z egipskim bóstwem Chonsu.|walka,wytrzymałość
+Marvel|Avengers|bohater|Ms. Marvel|Kamala Khan|Młoda bohaterka z Jersey City, fanka superbohaterów.|zmiana kształtu,energia
+Marvel|Avengers|bohater|America Chavez|America Chavez|Podróżniczka między wymiarami otwierająca gwiaździste portale.|portale,siła
+Marvel|Avengers|bohater|Shang-Chi|Shang-Chi|Mistrz sztuk walki, który odrzuca kryminalne dziedzictwo ojca.|sztuki walki
+Marvel|Street Level|bohater|Iron Fist|Danny Rand|Wojownik obdarzony mocą legendarnego Żelaznego Pięści.|chi,walka
+Marvel|Street Level|bohater|Luke Cage|Carl Lucas|Obrońca Harlemu o niemal niezniszczalnej skórze.|siła,odporność
+Marvel|Street Level|bohater|Jessica Jones|Jessica Jones|Prywatna detektyw z nadludzką siłą i trudną przeszłością.|siła,śledztwa
+Marvel|Street Level|bohater|Daredevil|Matt Murdock|Niewidomy prawnik o niezwykle wyczulonych zmysłach.|zmysły,walka
+Marvel|Street Level|antybohater|Punisher|Frank Castle|Były żołnierz prowadzący brutalną wojnę z przestępcami.|broń,taktyka
+Marvel|Street Level|antybohater|Elektra|Elektra Natchios|Wybitna zabójczyni o złożonej relacji z Daredevilem.|sai,walka
+Marvel|Street Level|zloczynca|Bullseye|Benjamin Poindexter|Zabójca o nadzwyczajnej celności.|rzut,walka
+Marvel|Street Level|bohater|Echo|Maya Lopez|Bohaterka o wyjątkowej zdolności naśladowania ruchów.|pamięć ruchowa,walka
+Marvel|Street Level|bohater|White Tiger|Ava Ayala|Bohaterka kontynuująca mistyczne dziedzictwo Białego Tygrysa.|amulet,walka
+Marvel|Street Level|bohater|Misty Knight|Mercedes Knight|Detektyw i wojowniczka z cybernetycznym ramieniem.|śledztwa,cybernetyka
+Marvel|Street Level|bohater|Colleen Wing|Colleen Wing|Mistrzyni miecza i sojuszniczka ulicznych bohaterów.|katana,walka
+Marvel|Street Level|bohater|Cloak|Tyrone Johnson|Bohater władający mrocznym wymiarem i teleportacją.|mrok,teleportacja
+Marvel|Street Level|bohater|Dagger|Tandy Bowen|Partnerka Cloaka, tworząca świetliste ostrza.|światło,leczenie
+Marvel|Avengers|bohater|Wonder Man|Simon Williams|Aktor i bohater o jonowej mocy.|siła,energia jonowa
+Marvel|Avengers|bohater|Hercules|Herakles|Mitologiczny heros występujący w świecie Marvela.|siła,walka
+Marvel|Avengers|bohater|Mockingbird|Bobbi Morse|Agentka S.H.I.E.L.D. i członkini Avengers.|walka,szpiegostwo
+Marvel|Young Avengers|bohater|Wiccan|Billy Kaplan|Młody czarodziej o wielkiej mocy związany z dziedzictwem Wandy.|magia,rzeczywistość
+Marvel|Young Avengers|bohater|Speed|Tommy Shepherd|Błyskawicznie szybki bohater i brat Wiccana.|superszybkość
+Marvel|Young Avengers|bohater|Hulkling|Teddy Altman|Bohater o skrullsko-kree'owskim pochodzeniu.|zmiana kształtu,siła
+Marvel|Young Avengers|bohater|Patriot|Eli Bradley|Młody bohater związany z dziedzictwem Kapitana Ameryki.|tarcza,walka
+Marvel|Young Avengers|bohater|Stature|Cassie Lang|Córka Scotta Langa, zmieniająca rozmiar.|zmiana rozmiaru
+Marvel|Young Avengers|bohater|Iron Lad|Nathaniel Richards|Młoda odsłona przyszłego podróżnika w czasie.|zbroja,podróże w czasie
+Marvel|X-Men|bohater|Professor X|Charles Xavier|Telepata i założyciel szkoły dla mutantów.|telepatia
+Marvel|X-Men|antybohater|Magneto|Max Eisenhardt|Władający magnetyzmem lider walczący o przyszłość mutantów.|magnetyzm
+Marvel|X-Men|bohater|Jean Grey|Jean Grey|Potężna telepatka i telekinetyczka, związana z Feniksem.|telepatia,telekineza
+Marvel|X-Men|bohater|Cyclops|Scott Summers|Przywódca X-Men emitujący promienie optyczne.|promienie optyczne,dowodzenie
+Marvel|X-Men|bohater|Storm|Ororo Munroe|Mutantka kontrolująca pogodę i królewską godność.|pogoda,lot
+Marvel|X-Men|bohater|Beast|Hank McCoy|Naukowiec i mutant o ogromnej sile i zwinności.|siła,intelekt
+Marvel|X-Men|bohater|Iceman|Bobby Drake|Mutant zdolny przekształcać ciało w lód.|lód
+Marvel|X-Men|bohater|Angel|Warren Worthington III|Skrzydlaty mutant, później znany również jako Archangel.|lot,skrzydła
+Marvel|X-Men|bohater|Colossus|Piotr Rasputin|Mutant przemieniający skórę w organiczną stal.|stal,siła
+Marvel|X-Men|bohater|Nightcrawler|Kurt Wagner|Teleportujący się mutant o niebieskiej skórze i chwytnym ogonie.|teleportacja,akrobatyka
+Marvel|X-Men|bohater|Rogue|Anna Marie|Mutantka przejmująca moce i wspomnienia przez dotyk.|absorpcja mocy,lot
+Marvel|X-Men|bohater|Gambit|Remy LeBeau|Członek X-Men ładujący przedmioty energią kinetyczną.|energia kinetyczna,karty
+Marvel|X-Men|bohater|Jubilee|Jubilation Lee|Mutantka generująca kolorowe wyładowania energii.|plazma
+Marvel|X-Men|bohater|Shadowcat|Kitty Pryde|Bohaterka przenikająca przez materię.|fazowanie
+Marvel|X-Men|bohater|Psylocke|Kwannon / Betsy Braddock|Dziedzictwo Psylocke obejmuje różne osoby i skomplikowane historie ciał.|telepatia,psychiczne ostrza
+Marvel|X-Men|bohater|Cable|Nathan Summers|Żołnierz z przyszłości i syn Cyclopsa.|telekineza,broń
+Marvel|X-Men|antybohater|Domino|Neena Thurman|Najemniczka o mutacyjnej zdolności wpływania na szczęście.|prawdopodobieństwo,broń
+Marvel|X-Men|bohater|Bishop|Lucas Bishop|Mutant z przyszłości pochłaniający energię.|absorpcja energii
+Marvel|X-Men|zloczynca|Mystique|Raven Darkhölme|Zmiennokształtna agentka i wieloletnia przeciwniczka X-Men.|zmiana postaci
+Marvel|X-Men|zloczynca|Sabretooth|Victor Creed|Brutalny mutant o regeneracji i wyostrzonych zmysłach.|regeneracja,pazury
+Marvel|X-Men|zloczynca|Juggernaut|Cain Marko|Obdarzony mistyczną mocą niszczyciel znany z niepowstrzymanej szarży.|siła,odporność
+Marvel|X-Men|zloczynca|Apocalypse|En Sabah Nur|Starożytny mutant wierzący w przetrwanie najsilniejszych.|transformacja,technologia
+Marvel|X-Men|zloczynca|Mister Sinister|Nathaniel Essex|Genetyk obsesyjnie zainteresowany mutacjami i eksperymentami.|genetyka,regeneracja
+Marvel|X-Men|antybohater|Emma Frost|Emma Frost|Telepatka, dawna Biała Królowa i mentorka mutantów.|telepatia,diamentowe ciało
+Marvel|X-Men|bohater|Magik|Illyana Rasputina|Czarodziejka i mutantka władająca Soulsword.|magia,teleportacja
+Marvel|X-Men|bohater|Polaris|Lorna Dane|Mutantka kontrolująca pole magnetyczne.|magnetyzm
+Marvel|X-Men|bohater|Havok|Alex Summers|Brat Cyclopsa emitujący energię plazmową.|plazma
+Marvel|X-Men|bohater|Banshee|Sean Cassidy|Irlandzki mutant o potężnym krzyku dźwiękowym.|krzyk,lot
+Marvel|X-Men|bohater|Dazzler|Alison Blaire|Wokalistka zamieniająca dźwięk w światło.|światło,energia
+Marvel|X-Men|bohater|Forge|Forge|Mutant o intuicyjnej zdolności konstruowania maszyn.|wynalazczość
+Marvel|X-Men|bohater|Multiple Man|Jamie Madrox|Mutant potrafiący tworzyć własne kopie.|duplikacja
+Marvel|X-Men|bohater|X-23|Laura Kinney|Bohaterka powstała w projekcie wykorzystującym materiał genetyczny Wolverine'a.|regeneracja,pazury
+Marvel|X-Men|zloczynca|Omega Red|Arkady Rossovich|Mutant powiązany z sowieckimi eksperymentami.|macki,śmiertelne feromony
+Marvel|X-Men|zloczynca|Lady Deathstrike|Yuriko Oyama|Cybernetycznie zmodyfikowana przeciwniczka Wolverine'a.|pazury,cybernetyka
+Marvel|X-Men|zloczynca|Blob|Fred Dukes|Mutant o niezwykłej masie i odporności.|odporność,siła
+Marvel|X-Men|zloczynca|Toad|Mortimer Toynbee|Mutant obdarzony skokami i żabimi zdolnościami.|skoki,język
+Marvel|X-Men|zloczynca|Pyro|St. John Allerdyce|Mutant kontrolujący istniejące płomienie.|ogień
+Marvel|X-Men|zloczynca|Avalanche|Dominikos Petrakis|Mutant wywołujący drgania i wstrząsy.|wstrząsy
+Marvel|X-Men|zloczynca|Shadow King|Amahl Farouk|Psychiczny pasożyt i potężny wróg telepatów.|telepatia,opętanie
+Marvel|X-Men|zloczynca|Onslaught|Onslaught|Psychiczna istota wyrosła z mrocznych wpływów Xavierów i Magneto.|telepatia,telekineza
+Marvel|X-Men|zloczynca|Cassandra Nova|Cassandra Nova|Niebezpieczna istota związana z historią Charlesa Xaviera.|telepatia
+Marvel|X-Men|zloczynca|Nimrod|Nimrod|Zaawansowany android Sentinel polujący na mutantów.|adaptacja,technologia
+Marvel|X-Men|bohater|Sunspot|Roberto da Costa|Mutant pochłaniający energię słoneczną.|energia słoneczna,siła
+Marvel|X-Men|bohater|Cannonball|Sam Guthrie|Mutant tworzący pole napędowe podczas lotu.|lot,odporność
+Marvel|X-Men|bohater|Wolfsbane|Rahne Sinclair|Mutantka potrafiąca zmieniać się w wilczą postać.|transformacja,instynkt
+Marvel|X-Men|bohater|Warpath|James Proudstar|Mutant o wielkiej sile i zdolnościach tropienia.|siła,zmysły
+Marvel|X-Men|bohater|Blink|Clarice Ferguson|Mutantka tworząca portale teleportacyjne.|portale
+Marvel|X-Men|bohater|Armor|Hisako Ichiki|Mutantka tworząca psychiczną zbroję.|psioniczny pancerz
+Marvel|Fantastic Four|bohater|Mister Fantastic|Reed Richards|Genialny naukowiec o rozciągliwym ciele, dowódca Fantastycznej Czwórki.|elastyczność,intelekt
+Marvel|Fantastic Four|bohater|Invisible Woman|Sue Storm|Bohaterka kontrolująca niewidzialność i pola siłowe.|niewidzialność,pola siłowe
+Marvel|Fantastic Four|bohater|Human Torch|Johnny Storm|Bohater pokrywający ciało płomieniami i latający dzięki ogniowi.|ogień,lot
+Marvel|Fantastic Four|bohater|The Thing|Ben Grimm|Pilot przemieniony w niezwykle silną skalistą istotę.|siła,odporność
+Marvel|Fantastic Four|bohater|Franklin Richards|Franklin Richards|Syn Reeda i Sue, obdarzony zdolnościami wpływania na rzeczywistość.|rzeczywistość
+Marvel|Fantastic Four|postac|Valeria Richards|Valeria Richards|Córka Reeda i Sue odznaczająca się wybitną inteligencją.|intelekt
+Marvel|Fantastic Four|zloczynca|Doctor Doom|Victor von Doom|Władca Latverii łączący naukę, zbroje i magię.|technologia,magia
+Marvel|Fantastic Four|antybohater|Silver Surfer|Norrin Radd|Dawny herold Galactusa podróżujący po kosmosie.|moc kosmiczna,lot
+Marvel|Fantastic Four|zloczynca|Galactus|Galactus|Kosmiczna istota żywiąca się energią planet.|moc kosmiczna
+Marvel|Fantastic Four|zloczynca|Annihilus|Annihilus|Władca Strefy Negatywnej i zagrożenie dla wielu światów.|kosmiczna laska,energia
+Marvel|Fantastic Four|zloczynca|Mole Man|Harvey Elder|Podziemny przeciwnik Fantastycznej Czwórki.|potwory podziemne
+Marvel|Fantastic Four|zloczynca|Super-Skrull|Kl'rt|Wojownik Skrulli kopiujący moce Fantastycznej Czwórki.|kopiowanie mocy
+Marvel|Fantastic Four|antybohater|Namor|Namor McKenzie|Król Atlantydy balansujący między światem ludzi i mórz.|lot,siła,woda
+Marvel|Fantastic Four|postac|H.E.R.B.I.E.|H.E.R.B.I.E.|Robotyczny towarzysz i asystent Fantastycznej Czwórki.|robotyka
+Marvel|Fantastic Four|postac|Alicia Masters|Alicia Masters|Niewidoma rzeźbiarka związana z Benem Grimmem.|rzeźba,empatia
+Marvel|Fantastic Four|postac|Uatu the Watcher|Uatu|Kosmiczny obserwator wydarzeń z Ziemi.|obserwacja,energia
+Marvel|Inhumans|bohater|Black Bolt|Blackagar Boltagon|Król Inhumans, którego głos może powodować potężne zniszczenia.|głos,energia
+Marvel|Inhumans|bohater|Medusa|Medusalith Amaquelin|Królowa Inhumans kontrolująca swoje włosy.|włosy,siła
+Marvel|Inhumans|bohater|Crystal|Crystalia Amaquelin|Inhumanka władająca żywiołami.|żywioły
+Marvel|Inhumans|postac|Lockjaw|Lockjaw|Ogromny pies o zdolnościach teleportacji.|teleportacja
+Marvel|Inhumans|bohater|Karnak|Karnak Mander-Azur|Wojownik rozpoznający słabe punkty przeciwników.|analiza,walka
+Marvel|Guardians|bohater|Star-Lord|Peter Quill|Przywódca Strażników Galaktyki wychowany wśród kosmicznych awanturników.|blastery,taktyka
+Marvel|Guardians|bohater|Gamora|Gamora|Zabójczyni wychowana przez Thanosa, która odrzuca jego drogę.|walka,miecze
+Marvel|Guardians|bohater|Drax|Drax the Destroyer|Wojownik oddany pokonaniu Thanosa w różnych ciągłościach.|siła,walka
+Marvel|Guardians|bohater|Rocket Raccoon|Rocket|Genialny konstruktor i strzelec o wyglądzie szopa.|technologia,broń
+Marvel|Guardians|bohater|Groot|Groot|Drzewopodobny kosmita będący lojalnym przyjacielem Rocketa.|regeneracja,rośliny
+Marvel|Guardians|bohater|Mantis|Mantis|Empatyczna bohaterka o zdolnościach wyczuwania emocji.|empatia,walka
+Marvel|Guardians|antybohater|Yondu|Yondu Udonta|Kosmiczny łowca używający sterowanej gwizdem strzały w wersji filmowej.|strzała,walka
+Marvel|Guardians|bohater|Nova|Richard Rider|Członek Korpusu Nova obdarzony energią kosmiczną.|lot,energia
+Marvel|Guardians|antybohater|Adam Warlock|Adam Warlock|Kosmiczna istota łącząca wątki Duszy i Kamieni Nieskończoności.|kosmiczna energia
+Marvel|Guardians|zloczynca|High Evolutionary|Herbert Wyndham|Genetyk obsesyjnie udoskonalający żywe istoty.|genetyka,technologia
+Marvel|Guardians|zloczynca|Ronan the Accuser|Ronan|Wojownik Kree i bezlitosny oskarżyciel.|kosmiczna broń
+Marvel|Guardians|zloczynca|Ego|Ego|Żywa planeta o świadomości i potężnych możliwościach.|moc kosmiczna
+Marvel|Asgard|bohater|Korg|Korg|Wojownik z rasy Kronanów i przyjaciel Thora w MCU.|siła,odporność
+Marvel|Asgard|bohater|Beta Ray Bill|Beta Ray Bill|Kosmiczny wojownik godny mocy Thora.|Mjolnir,Stormbreaker
+Marvel|Asgard|zloczynca|Hela|Hela|Asgardzka bogini śmierci, a w MCU siostra Thora.|nekromancja,ostrza
+Marvel|Asgard|postac|Odin|Odin Borson|Władca Asgardu i ojciec Thora.|Odinforce,magia
+Marvel|Asgard|bohater|Valkyrie|Brunnhilde / inne|Walkiria z Asgardu, której historia różni się między adaptacjami.|walka,miecz
+Marvel|Asgard|bohater|Lady Sif|Sif|Asgardzka wojowniczka związana z legendą Thora.|walka
+Marvel|Asgard|bohater|Heimdall|Heimdall|Strażnik Bifrostu o niezwykłym wzroku.|zmysły,walka
+Marvel|Asgard|zloczynca|Gorr|Gorr the God Butcher|Wojownik ogarnięty nienawiścią do bogów.|Necrosword
+Marvel|Asgard|zloczynca|Malekith|Malekith the Accursed|Władca Mrocznych Elfów w konflikcie z Asgardem.|magia,walka
+Marvel|Asgard|zloczynca|Surtur|Surtur|Ognisty olbrzym związany z Ragnarokiem.|ogień,siła
+Marvel|Asgard|bohater|Jane Foster|Jane Foster|Naukowczyni, która w części opowieści zostaje Potężnym Thorem.|Mjolnir,pioruny
+Marvel|Kosmos|zloczynca|Thanos|Thanos|Tytan dążący do dominacji nad życiem, posiadający moc i genialny intelekt.|siła,Kamienie Nieskończoności
+Marvel|Kosmos|postac|The Living Tribunal|Living Tribunal|Kosmiczny sędzia równowagi wieloświata.|moc kosmiczna
+Marvel|Kosmos|postac|Eternity|Eternity|Uosobienie kosmicznej rzeczywistości Marvela.|moc kosmiczna
+Marvel|Kosmos|postac|Death|Death|Personifikacja śmierci w komiksowym świecie Marvela.|kosmiczna moc
+Marvel|Kosmos|zloczynca|Dormammu|Dormammu|Władca Mrocznego Wymiaru, przeciwnik Strange'a.|magia,moc kosmiczna
+Marvel|Kosmos|antybohater|Mephisto|Mephisto|Demoniczny manipulator zawierający zdradliwe układy.|magia,iluzje
+Marvel|Kosmos|zloczynca|Green Goblin II|Harry Osborn|Przyjaciel Petera, który w części historii obejmuje dziedzictwo Goblina.|szybowiec,bomby
+DC|Bat-Family|bohater|Huntress|Helena Bertinelli|Zdeterminowana łowczyni przestępców związana z Gotham.|kusza,walka
+DC|Bat-Family|bohater|Spoiler|Stephanie Brown|Bohaterka, która sprzeciwia się przestępstwom ojca Cluemastera.|walka,taktyka
+DC|Bat-Family|bohater|Orphan|Cassandra Cain|Wybitna wojowniczka wychowywana na zabójczynię, później obrończyni Gotham.|walka,odczytywanie ruchów
+DC|Bat-Family|bohater|Batwing|Luke Fox|Wynalazca i bohater noszący zaawansowany pancerz Batwinga.|zbroja,lot
+DC|Bat-Family|bohater|Signal|Duke Thomas|Młody bohater Gotham obdarzony zdolnościami związanymi ze światłem.|światło,walka
+DC|Bat-Family|bohater|Batman Beyond|Terry McGinnis|Bohater z przyszłości korzystający z nowoczesnego stroju Batmana.|zbroja,lot
+DC|Bat-Family|antybohater|Batman Flashpoint|Thomas Wayne|Alternatywny Batman, którym po śmierci Bruce'a zostaje jego ojciec.|broń,śledztwa
+DC|Bat-Family|zloczynca|Hush|Thomas Elliot|Chirurg i prześladowca Bruce'a Wayne'a posługujący się manipulacją.|chirurgia,spisek
+DC|Bat-Family|zloczynca|Clayface|Basil Karlo|Zmiennokształtny przeciwnik Batmana o plastycznym ciele.|zmiana kształtu
+DC|Bat-Family|zloczynca|Killer Croc|Waylon Jones|Człowiek o gadziej skórze i nadzwyczajnej sile.|siła,odporność
+DC|Bat-Family|zloczynca|Man-Bat|Kirk Langstrom|Naukowiec przemieniony w nietoperzopodobne stworzenie.|lot,echolokacja
+DC|Bat-Family|zloczynca|Black Mask|Roman Sionis|Bezwzględny gangster władający przestępczym Gotham.|strategia,broń
+DC|Bat-Family|zloczynca|Mad Hatter|Jervis Tetch|Przestępca stosujący technologię kontroli umysłu.|hipnoza,technologia
+DC|Bat-Family|zloczynca|Calendar Man|Julian Day|Zbrodniarz obsesyjnie planujący czyny wokół dat.|planowanie,zagadki
+DC|Bat-Family|zloczynca|Firefly|Garfield Lynns|Podpalacz wykorzystujący sprzęt latający i miotacze ognia.|ogień,lot
+DC|Bat-Family|zloczynca|Victor Zsasz|Victor Zsasz|Seryjny morderca znakujący ciało po kolejnych zbrodniach.|skradanie,walka
+DC|Bat-Family|zloczynca|Professor Pyg|Lazlo Valentin|Zbrodniarz znany z brutalnych eksperymentów na ludziach.|chirurgia,chemia
+DC|Bat-Family|zloczynca|Talon|William Cobb|Zabójca związany z tajemniczym Trybunałem Sów.|walka,regeneracja
+DC|Bat-Family|zloczynca|Deadshot|Floyd Lawton|Najemny strzelec o bezbłędnej niemal celności.|broń,strzelectwo
+DC|Bat-Family|zloczynca|Killer Moth|Drury Walker|Kostiumowy przestępca naśladujący styl Batmana.|gadżety
+DC|Bat-Family|antybohater|Azrael|Jean-Paul Valley|Bohater i mściciel związany z tajnym Zakonem Świętego Dumasa.|walka,broń
+DC|Bat-Family|postac|Lucius Fox|Lucius Fox|Dyrektor Wayne Enterprises wspierający Bruce'a.|technologia,zarządzanie
+DC|Bat-Family|postac|Leslie Thompkins|Leslie Thompkins|Lekarka i sojuszniczka rodziny Wayne'ów.|medycyna
+DC|Super-Family|bohater|Jon Kent|Jonathan Samuel Kent|Syn Clarka i Lois, który kontynuuje dziedzictwo Supermana.|lot,siła
+DC|Super-Family|bohater|Power Girl|Kara Zor-L|Kryptonianka z alternatywnej Ziemi.|lot,siła
+DC|Super-Family|bohater|Steel|John Henry Irons|Inżynier broniący Metropolis w inspirowanym Supermanem pancerzu.|pancerz,młot
+DC|Super-Family|antybohater|Bizarro|Bizarro|Niedoskonały duplikat Supermana o odmiennych cechach.|siła,lot
+DC|Super-Family|zloczynca|Metallo|John Corben|Cyborg z kryptonitowym źródłem zasilania.|kryptonit,cybernetyka
+DC|Super-Family|zloczynca|Parasite|Rudy Jones|Wróg zdolny przejmować energię i moce innych.|absorpcja mocy
+DC|Super-Family|zloczynca|Livewire|Leslie Willis|Przeciwniczka Supermana o elektrycznych zdolnościach.|elektryczność
+DC|Super-Family|zloczynca|Mister Mxyzptlk|Mxyzptlk|Istota z piątego wymiaru zmieniająca rzeczywistość.|rzeczywistość
+DC|Super-Family|zloczynca|Mongul|Mongul|Despotyczny władca Warworld.|siła,broń
+DC|Super-Family|antybohater|Lobo|Lobo|Kosmiczny łowca nagród o ogromnej sile i regeneracji.|regeneracja,siła
+DC|Super-Family|zloczynca|Toyman|Winslow Schott|Przestępca wytwarzający niebezpieczne mechaniczne zabawki.|robotyka
+DC|Super-Family|zloczynca|Superboy-Prime|Clark Kent|Kryptonianin z alternatywnej Ziemi, który staje się groźnym antagonistą.|lot,siła
+DC|Super-Family|antybohater|Eradicator|Eradicator|Kryptoński konstrukt obdarzony potężnymi zdolnościami.|energia,lot
+DC|Super-Family|zloczynca|Cyborg Superman|Hank Henshaw|Człowiek powiązany z technologią, podszywający się pod Supermana.|cybernetyka,lot
+DC|Super-Family|postac|Jimmy Olsen|James Olsen|Fotoreporter Daily Planet i przyjaciel Supermana.|fotografia
+DC|Super-Family|postac|Jor-El|Jor-El|Kryptoński naukowiec i ojciec Kala-Ela.|nauka
+DC|Super-Family|postac|Lara Lor-Van|Lara Lor-Van|Matka Supermana, która pomaga uratować syna przed zagładą Kryptona.|nauka
+DC|Super-Family|postac|Jonathan Kent|Jonathan Kent|Ziemski ojciec Clarka i ważny przewodnik moralny.|wsparcie
+DC|Super-Family|postac|Martha Kent|Martha Kent|Ziemska matka Clarka, pomagająca mu wybrać dobro.|wsparcie
+DC|Super-Family|postac|Krypto|Krypto|Superpies ze zdolnościami podobnymi do kryptońskich superbohaterów.|lot,siła
+DC|Justice League|bohater|Hawkman|Carter Hall|Skrzydlaty bohater z historią reinkarnacji i starożytnych artefaktów.|lot,walka
+DC|Justice League|bohater|Hawkgirl|Kendra Saunders|Skrzydlata wojowniczka związana z dziedzictwem Thanagaru.|lot,walka
+DC|Justice League|bohater|The Atom|Ray Palmer|Naukowiec mogący zmniejszać rozmiar swego ciała.|zmiana rozmiaru
+DC|Justice League|bohater|Firestorm|Ronnie Raymond / Martin Stein|Bohater powstały z połączenia dwóch osób w jądrową istotę.|transmutacja,energia
+DC|Justice League|bohater|Vixen|Mari McCabe|Bohaterka przywołująca moce zwierząt dzięki magicznemu totemowi.|zwierzęce moce
+DC|Justice League|bohater|Booster Gold|Michael Jon Carter|Przybysz z przyszłości wykorzystujący technologię do heroicznych czynów.|lot,energia
+DC|Justice League|bohater|Blue Beetle|Ted Kord|Geniusz bez nadludzkich mocy korzystający z gadżetów.|technologia,walka
+DC|Justice League|bohater|Plastic Man|Patrick O'Brian|Dawny przestępca o wyjątkowo elastycznym ciele.|elastyczność
+DC|New Gods|bohater|Mister Miracle|Scott Free|Mistrz ucieczek i członek Nowych Bogów.|ucieczki,technologia
+DC|New Gods|bohater|Big Barda|Big Barda|Wojowniczka z Apokolips, która odrzuciła reżim Darkseida.|siła,walka
+DC|New Gods|bohater|Orion|Orion|Syn Darkseida wychowany na New Genesis.|siła,kosmiczna energia
+DC|Justice League|bohater|Black Lightning|Jefferson Pierce|Nauczyciel i superbohater kontrolujący elektryczność.|elektryczność
+DC|Justice League|bohater|Static|Virgil Hawkins|Młody bohater manipulujący elektromagnetyzmem.|elektromagnetyzm
+DC|Justice League|bohater|Red Tornado|Red Tornado|Android obdarzony życiem i kontrolą nad wiatrem.|wiatr,lot
+DC|Mistyczni|bohater|Doctor Fate|Kent Nelson|Mistyczny obrońca korzystający z hełmu Nabu.|magia
+DC|Mistyczni|antybohater|Etrigan|Etrigan|Rymujący demon związany z Jasonem Bloodem.|ogień,magia
+DC|Mistyczni|antybohater|Spectre|Jim Corrigan / Spectre|Nadprzyrodzony duch zemsty wymierzający sprawiedliwość.|boska moc
+DC|Mistyczni|postac|Phantom Stranger|Phantom Stranger|Tajemniczy nieśmiertelny obserwator magicznych wydarzeń.|magia
+DC|Green Lantern Corps|bohater|Green Lantern|Jessica Cruz|Latarnia, która musi pokonać własny lęk.|pierścień mocy
+DC|Green Lantern Corps|bohater|Green Lantern|Guy Gardner|Odważny i impulsywny członek Korpusu.|pierścień mocy
+DC|Green Lantern Corps|bohater|Green Lantern|Kyle Rayner|Artysta wybrany przez pierścień Zielonej Latarni.|pierścień mocy
+DC|Green Lantern Corps|bohater|Green Lantern|Simon Baz|Bohater, którego pierścień prowadzi do galaktycznych przygód.|pierścień mocy
+DC|Justice Society|bohater|Green Lantern|Alan Scott|Pierwsza Zielona Latarnia, o odmiennym źródle mocy niż Hal Jordan.|mistyczny pierścień
+DC|Green Lantern Corps|zloczynca|Larfleeze|Larfleeze|Chciwy właściciel pomarańczowej energii emocjonalnej.|pomarańczowy pierścień
+DC|Green Lantern Corps|zloczynca|Atrocitus|Atrocitus|Przywódca Korpusu Czerwonych Latarni, kierowany gniewem.|czerwony pierścień
+DC|Green Lantern Corps|bohater|Saint Walker|Bro'Dee Walker|Błękitna Latarnia związana z nadzieją.|niebieski pierścień
+DC|Green Lantern Corps|antybohater|Star Sapphire|Carol Ferris|Wojowniczka posługująca się fioletem miłości.|fioletowy pierścień
+DC|Green Lantern Corps|zloczynca|Nekron|Nekron|Uosobienie śmierci dowodzące Czarnymi Latarniami.|śmierć,energia
+DC|Green Lantern Corps|zloczynca|Black Hand|William Hand|Antagonista powiązany z nekromancją i czarnymi pierścieniami.|czarna energia
+DC|Mistyczni|zloczynca|Trigon|Trigon|Demoniczny ojciec Raven, zagrożenie dla wymiarów.|magia,siła
+DC|Kryzysy|zloczynca|Anti-Monitor|Anti-Monitor|Kosmiczna siła zniszczenia antymaterii.|antymateria
+DC|Kryzysy|postac|Monitor|Mar Novu|Kosmiczna istota obserwująca kryzysy wieloświata.|kosmiczna moc
+DC|Kryzysy|postac|Pariah|Kell Mossa|Postać związana z katastrofą wielu światów.|podróże między światami
+DC|Titans|bohater|Kid Flash|Bart Allen|Błyskawiczny członek młodzieżowych drużyn.|Speed Force
+DC|Titans|bohater|Aqualad|Garth|Młody Atlantyda, późniejszy Tempest.|woda,magia
+DC|Titans|bohater|Arsenal|Roy Harper|Łucznik i dawny pomocnik Green Arrowa.|łucznictwo
+DC|Titans|bohater|Donna Troy|Donna Troy|Amazonka i dawna Wonder Girl.|siła,lot
+DC|Titans|bohater|Terra|Tara Markov|Młoda bohaterka o zdolnościach geokinetycznych i skomplikowanej historii.|ziemia
+DC|Titans|bohater|Superboy|Jonathan Kent / inni|Tożsamość noszona przez młodszych bohaterów z rodziny Supermana.|siła,lot
+DC|Titans|bohater|Miss Martian|M'gann M'orzz|Młoda Marsjanka o telepatii i zdolności zmiany kształtu.|telepatia,zmiana postaci
+DC|Titans|bohater|Impulse|Bart Allen|Wnuk Barry'ego i błyskawiczny bohater z przyszłości.|Speed Force
+DC|Titans|bohater|Wonder Girl|Cassie Sandsmark|Młoda bohaterka związana z greckimi bogami.|siła,lot
+DC|Titans|bohater|Bluebird|Harper Row|Młoda bohaterka Gotham walcząca z użyciem technologii.|elektryczność,walka
+DC|Doom Patrol|bohater|Robotman|Cliff Steele|Człowiek, którego mózg umieszczono w robotycznym ciele.|robotyczne ciało
+DC|Doom Patrol|bohater|Negative Man|Larry Trainor|Lotnik powiązany z tajemniczą negatywną energią.|negatywna energia
+DC|Doom Patrol|bohater|Elasti-Woman|Rita Farr|Aktorka potrafiąca zmieniać rozmiary i kształty.|elastyczność
+DC|Doom Patrol|bohater|Crazy Jane|Kay Challis|Bohaterka o wielu osobowościach i odpowiadających im mocach.|różne moce
+DC|Doom Patrol|postac|Niles Caulder|The Chief|Naukowiec związany z genezą Doom Patrol.|intelekt
+DC|Doom Patrol|zloczynca|Mr. Nobody|Eric Morden|Absurdalny przeciwnik zespołu Doom Patrol.|zmiana rzeczywistości
+DC|Suicide Squad|zloczynca|Captain Boomerang|George Harkness|Przestępca używający specjalnych bumerangów.|bumerangi
+DC|Suicide Squad|antybohater|Bloodsport|Robert DuBois|Najemnik wyposażony w zaawansowaną broń.|broń
+DC|Suicide Squad|antybohater|Rick Flag|Rick Flag Jr.|Żołnierz nadzorujący misje Task Force X.|dowodzenie,walka
+DC|Suicide Squad|zloczynca|Enchantress|June Moone|Czarodziejka o niszczycielskich możliwościach magicznych.|magia
+DC|Suicide Squad|antybohater|Ratcatcher II|Cleo Cazo|Młoda kobieta kierująca szczurami w filmowej wersji Task Force X.|kontrola szczurów
+DC|Justice League|zloczynca|Gorilla Grodd|Grodd|Rozumny goryl obdarzony potężną telepatią.|telepatia,siła
+DC|Justice League|zloczynca|Captain Cold|Leonard Snart|Przeciwnik Flasha używający zaawansowanej broni kriogenicznej.|zimno
+DC|Justice League|zloczynca|Heat Wave|Mick Rory|Wróg Flasha specjalizujący się w broni płomieniowej.|ogień
+DC|Justice League|zloczynca|Mirror Master|Sam Scudder|Przestępca korzystający z technologii luster.|lustra,portale
+DC|Justice League|zloczynca|Weather Wizard|Mark Mardon|Wróg Flasha kontrolujący zjawiska pogodowe.|pogoda
+DC|Justice League|zloczynca|Black Manta|David Hyde|Bezlitosny podwodny przeciwnik Aquamana.|zbroja,promienie
+DC|Justice League|zloczynca|Ocean Master|Orm Marius|Brat Aquamana i pretendent do tronu Atlantydy.|magia,walka
+DC|Justice League|zloczynca|Ares|Ares|Grecki bóg wojny, przeciwnik Wonder Woman.|wojna,magia
+DC|Justice League|zloczynca|Circe|Circe|Czarodziejka i wróg Wonder Woman.|magia,transformacja
+DC|Justice League|zloczynca|Vandal Savage|Vandal Savage|Nieśmiertelny strateg manipulujący historią ludzkości.|nieśmiertelność,strategia
+DC|Justice League|zloczynca|Despero|Despero|Kosmiczny przeciwnik Justice League o potężnej telepatii.|telepatia,siła
+Inne|Watchmen|antybohater|Ozymandias|Adrian Veidt|Wybitny strateg ze świata Watchmen, kierujący się utylitarną logiką.|intelekt,walka
+Inne|Invincible|bohater|Allen the Alien|Allen|Kosmiczny wojownik pomagający walczyć z Viltrumitami.|siła,lot
+Inne|Invincible|zloczynca|Thragg|Thragg|Przywódca Imperium Viltrumitów i brutalny wojownik.|lot,siła
+Inne|Invincible|zloczynca|Conquest|Conquest|Stary, wyjątkowo brutalny wojownik Viltrumitów.|lot,siła
+Inne|Invincible|bohater|Rex Splode|Rex Sloan|Bohater potrafiący ładować przedmioty wybuchową energią.|eksplozje
+Inne|Invincible|bohater|Dupli-Kate|Kate Cha|Bohaterka tworząca kopie samej siebie.|duplikacja
+Inne|Invincible|bohater|Monster Girl|Amanda|Dziewczyna zmieniająca się w potworną, silniejszą postać.|transformacja
+Inne|Invincible|antybohater|Cecil Stedman|Cecil Stedman|Pragmatyczny szef światowej obrony przed zagrożeniami.|szpiegostwo,strategia
+Inne|Invincible|bohater|The Immortal|The Immortal|Bohater istniejący od stuleci i potrafiący powracać do życia.|siła,nieśmiertelność
+Inne|Invincible|bohater|Shrinking Rae|Rae|Bohaterka mogąca zmniejszać swój rozmiar.|zmiana rozmiaru
+Inne|Invincible|antybohater|Angstrom Levy|Angstrom Levy|Podróżnik między światami obsesyjnie skonfliktowany z Invincible.|portale
+Inne|Invincible|postac|Debbie Grayson|Deborah Grayson|Matka Marka, która musi zmierzyć się z prawdą o swoim mężu.|wsparcie
+Inne|Invincible|bohater|Oliver Grayson|Oliver Grayson|Młodszy przyrodni brat Marka Graysona.|lot,siła
+Inne|Spawn|antybohater|Violator|Clown|Demon przybierający karykaturalną postać klauna.|transformacja,magia
+Inne|Spawn|bohater|Angela|Angela|Łowczyni związana z niebiańskimi i piekielnymi konfliktami.|walka
+Inne|Spawn|zloczynca|Malebolgia|Malebolgia|Demoniczny władca stojący za pochodzeniem Spawna.|piekielna magia
+Inne|Spawn|postac|Wanda Blake|Wanda Blake|Ukochana Ala Simmonsa, ważna dla jego powrotu.|wsparcie
+Inne|Hellboy|bohater|Liz Sherman|Elizabeth Sherman|Agentka B.P.R.D. kontrolująca ogień.|pirokinetyka
+Inne|Hellboy|postac|Professor Bruttenholm|Trevor Bruttenholm|Przybrany ojciec Hellboya i założyciel B.P.R.D.|badania
+Inne|Hellboy|bohater|Lobster Johnson|Lobster Johnson|Pulpowy mściciel walczący z okultyzmem i przestępczością.|walka,broń
+Inne|Hellboy|zloczynca|Rasputin|Grigori Rasputin|Okultysta działający na rzecz sił apokaliptycznych.|magia
+Inne|TMNT|bohater|April O'Neil|April O'Neil|Przyjaciółka żółwi, reporterka lub badaczka zależnie od adaptacji.|śledztwa
+Inne|TMNT|bohater|Casey Jones|Casey Jones|Uliczny mściciel walczący sprzętem sportowym.|walka
+Inne|TMNT|zloczynca|Krang|Krang|Pozaziemska istota kierująca mechanicznymi ciałami.|robotyka,telepatia
+Inne|TMNT|zloczynca|Bebop|Bebop|Zmutowany guziec będący jednym ze sług Shreddera.|siła,broń
+Inne|TMNT|zloczynca|Rocksteady|Rocksteady|Zmutowany nosorożec i wspólnik Bebopa.|siła,broń
+Inne|TMNT|antybohater|Karai|Karai|Wojowniczka i przywódczyni związana z Klanem Stopy.|ninjutsu
+Inne|TMNT|antybohater|Leatherhead|Leatherhead|Zmutowany aligator, którego rola zależy od adaptacji.|siła
+Inne|TMNT|bohater|Usagi Yojimbo|Miyamoto Usagi|Samuraj-królik z niezależnej serii komiksowej spotykający żółwie.|katana,walka
+Inne|The Boys|bohater|Hughie Campbell|Hughie Campbell|Zwykły człowiek uwikłany w walkę z nadużyciami superbohaterów.|odwaga,strategia
+Inne|The Boys|antybohater|Frenchie|Frenchie|Ekspert materiałów wybuchowych działający w ekipie Butchera.|materiały wybuchowe
+Inne|The Boys|antybohater|Mother's Milk|Marvin T. Milk|Członek The Boys dbający o zespół i jego cele.|taktyka,walka
+Inne|The Boys|antybohater|Kimiko|Kimiko Miyashiro|Wojowniczka obdarzona regeneracją i wielką siłą.|regeneracja,siła
+Inne|The Boys|antybohater|A-Train|Reggie Franklin|Błyskawiczny członek Siódemki uwikłany w działania Vought.|superszybkość
+Inne|The Boys|zloczynca|The Deep|Kevin Moskowitz|Członek Siódemki komunikujący się z organizmami morskimi.|woda,telepatia morska
+Inne|The Boys|postac|Ashley Barrett|Ashley Barrett|Menadżerka Vought próbująca przetrwać w strukturze władzy.|zarządzanie
+Inne|The Boys|zloczynca|Soldier Boy|Ben|Weteran superbohaterów, którego legenda kryje mroczną historię.|siła,energia
+Inne|The Boys|zloczynca|Stormfront|Stormfront|Superbohaterka kryjąca skrajnie niebezpieczną ideologię.|elektryczność,lot
+Inne|The Boys|bohater|Supersonic|Alex|Dawny znajomy Starlight, superbohater występujący w serialu.|siła
+Inne|Watchmen|antybohater|Rorschach|Walter Kovacs|Bezkompromisowy mściciel prowadzący brutalne śledztwa.|śledztwa,walka
+Inne|Watchmen|antybohater|Doctor Manhattan|Jon Osterman|Fizyk przemieniony w byt o potężnej kontroli materii.|materia,czas
+Inne|Watchmen|bohater|Nite Owl II|Dan Dreiberg|Były zamaskowany bohater wykorzystujący technologię.|gadżety,lot
+Inne|Watchmen|antybohater|Silk Spectre II|Laurie Juspeczyk|Bohaterka wychowana w cieniu dawnego pokolenia.|walka
+Inne|Watchmen|antybohater|The Comedian|Edward Blake|Brutalny rządowy agent, którego śmierć rozpoczyna opowieść.|broń,walka
+Inne|Watchmen|bohater|Nite Owl I|Hollis Mason|Bohater dawnego pokolenia Minutemen.|walka
+Inne|Watchmen|postac|Silk Spectre I|Sally Jupiter|Dawna zamaskowana bohaterka i matka Laurie.|walka
+Inne|Wiedźmin|bohater|Triss Merigold|Triss Merigold|Czarodziejka związana z Geraltem i Ciri.|magia
+Inne|Wiedźmin|postac|Jaskier|Julian Alfred Pankratz|Trubadur i wierny towarzysz Geralta.|pieśni,dyplomacja
+Inne|Wiedźmin|antybohater|Vesemir|Vesemir|Doświadczony wiedźmin i mentor z Kaer Morhen.|znaki,szermierka
+Inne|Wiedźmin|antybohater|Lambert|Lambert|Wiedźmin ze szkoły Wilka, znany z ciętego języka.|znaki,szermierka
+Inne|Wiedźmin|bohater|Eskel|Eskel|Wiedźmin i przyjaciel Geralta.|znaki,szermierka
+Inne|Wiedźmin|zloczynca|Eredin|Eredin Bréacc Glas|Król Dzikiego Gonu w opowieściach o Ciri.|magia,walka
+Inne|Wiedźmin|zloczynca|Vilgefortz|Vilgefortz|Potężny czarodziej i jeden z głównych przeciwników Geralta.|magia
+Inne|Wiedźmin|zloczynca|Emhyr var Emreis|Emhyr var Emreis|Cesarz Nilfgaardu o skomplikowanych więziach z Ciri.|polityka,strategia
+Inne|Wiedźmin|postac|Zoltan Chivay|Zoltan Chivay|Krasnolud i przyjaciel Geralta.|walka
+Inne|Wiedźmin|postac|Regis|Emiel Regis|Wyższy wampir związany z kompanią Geralta.|regeneracja,wampiryzm
+Inne|Wiedźmin|zloczynca|Dettlaff|Dettlaff van der Eretein|Wyższy wampir ważny dla dodatku Krew i wino.|wampiryzm
+Inne|Star Wars|bohater|Princess Leia|Leia Organa|Przywódczyni Rebelii i siostra Luke'a Skywalkera.|Moc,strategia
+Inne|Star Wars|bohater|Han Solo|Han Solo|Przemytnik, który zostaje bohaterem Rebelii.|pilotaż,blaster
+Inne|Star Wars|bohater|Chewbacca|Chewbacca|Wookiee, lojalny przyjaciel Hana Solo.|siła,broń
+Inne|Star Wars|postac|R2-D2|R2-D2|Astromechaniczny droid wspierający rebeliantów.|hakowanie,mechanika
+Inne|Star Wars|postac|C-3PO|C-3PO|Protokolarny droid posługujący się wieloma językami.|tłumaczenie
+Inne|Star Wars|bohater|Yoda|Yoda|Mistrz Jedi znany z ogromnej mądrości.|Moc,miecz świetlny
+Inne|Star Wars|bohater|Mace Windu|Mace Windu|Mistrz Jedi i członek najwyższej Rady Jedi.|Moc,miecz świetlny
+Inne|Star Wars|bohater|Qui-Gon Jinn|Qui-Gon Jinn|Mistrz Jedi, który odkrywa niezwykły potencjał Anakina.|Moc
+Inne|Star Wars|zloczynca|Darth Maul|Maul|Zabrakiański wojownik Sithów uzbrojony w podwójny miecz.|Moc,miecz świetlny
+Inne|Star Wars|zloczynca|Count Dooku|Dooku|Były Jedi, późniejszy Lord Sithów.|Moc,szermierka
+Inne|Star Wars|zloczynca|General Grievous|Grievous|Cyborg i dowódca Separatystów kolekcjonujący miecze świetlne.|cztery miecze
+Inne|Star Wars|bohater|Padmé Amidala|Padmé Amidala|Senatorka Naboo i matka Luke'a oraz Lei.|dyplomacja
+Inne|Star Wars|bohater|Rey|Rey Skywalker|Bohaterka odnajdująca własną drogę w Mocy.|Moc,miecz świetlny
+Inne|Star Wars|antybohater|Kylo Ren|Ben Solo|Syn Hana i Lei, zmagający się ze spuścizną Vaderów.|Moc,miecz świetlny
+Inne|Star Wars|bohater|Finn|FN-2187|Były szturmowiec Najwyższego Porządku.|blaster,walka
+Inne|Star Wars|bohater|Poe Dameron|Poe Dameron|Pilot i dowódca Ruchu Oporu.|pilotaż
+Inne|Star Wars|antybohater|Boba Fett|Boba Fett|Łowca nagród w mandaloriańskiej zbroi.|pancerz,broń
+Inne|Star Wars|bohater|Din Djarin|The Mandalorian|Łowca nagród opiekujący się Grogu.|beskar,blaster
+Inne|Star Wars|bohater|Grogu|Grogu|Dziecko obdarzone Mocą i wychowanek Dina Djarina.|Moc
+Inne|Star Wars|bohater|Bo-Katan Kryze|Bo-Katan Kryze|Mandaloriańska wojowniczka dążąca do przywrócenia ładu na Mandalorze.|zbroja,walka
+Inne|Star Wars|antybohater|Fennec Shand|Fennec Shand|Wybitna snajperka działająca w galaktycznym półświatku.|strzelectwo
+Inne|Star Wars|bohater|Captain Rex|CT-7567|Dowódca klonów lojalny wobec Ahsoki i Anakina.|taktyka,blaster
+Inne|Star Wars|bohater|Ezra Bridger|Ezra Bridger|Młody Jedi z załogi Ghosta.|Moc
+Inne|Star Wars|bohater|Hera Syndulla|Hera Syndulla|Pilotka i dowódczyni rebelianckiej załogi Ghosta.|pilotaż
+Inne|Star Wars|bohater|Sabine Wren|Sabine Wren|Mandaloriańska artystka i wojowniczka.|blaster,zbroja
+Inne|Star Wars|bohater|Cal Kestis|Cal Kestis|Ocalały padawan z gier Jedi: Fallen Order i Survivor.|Moc,miecz świetlny
+Inne|Star Wars|zloczynca|Grand Admiral Thrawn|Mitth'raw'nuruodo|Błyskotliwy strateg imperialnej floty.|strategia
+Inne|Star Wars|zloczynca|Asajj Ventress|Asajj Ventress|Wojowniczka szkolona w ciemnej stronie Mocy.|Moc,szermierka
+Inne|Star Wars|antybohater|Cad Bane|Cad Bane|Bezwzględny łowca nagród z Duro.|broń
+Inne|Star Wars|postac|Jabba the Hutt|Jabba Desilijic Tiure|Przestępczy boss Tatooine.|wpływy
+Inne|Dragon Ball|bohater|Gohan|Son Gohan|Syn Goku o wielkim potencjale bojowym.|ki,transformacje
+Inne|Dragon Ball|bohater|Piccolo|Piccolo|Nameczanin i mentor Gohana, dawny rywal Goku.|ki,regeneracja
+Inne|Dragon Ball|bohater|Trunks|Trunks|Syn Vegety i Bulmy, także wojownik z przyszłości.|ki,transformacje
+Inne|Dragon Ball|bohater|Goten|Son Goten|Młodszy syn Goku, potrafiący osiągać Super Saiyana.|ki
+Inne|Dragon Ball|bohater|Bulma|Bulma Brief|Genialna wynalazczyni, która rozpoczęła wyprawę po Smocze Kule.|wynalazczość
+Inne|Dragon Ball|bohater|Krillin|Krilin|Przyjaciel Goku, jeden z najważniejszych ziemskich wojowników.|ki,sztuki walki
+Inne|Dragon Ball|bohater|Master Roshi|Kame-Sen'nin|Mistrz sztuk walki i nauczyciel Kamehamehy.|ki
+Inne|Dragon Ball|antybohater|Android 17|Lapis|Android będący później sojusznikiem obrońców Ziemi.|energia,bariera
+Inne|Dragon Ball|antybohater|Android 18|Lazuli|Androidka i członkini rodziny Krillina.|energia,siła
+Inne|Dragon Ball|zloczynca|Cell|Cell|Bioandroid stworzony z materiału genetycznego wojowników.|absorpcja,ki
+Inne|Dragon Ball|zloczynca|Majin Buu|Majin Buu|Magiczna istota występująca w różnych formach i rolach.|regeneracja,magia
+Inne|Dragon Ball|antybohater|Beerus|Beerus|Bóg Zniszczenia siódmego wszechświata.|Hakai,ki
+Inne|Dragon Ball|postac|Whis|Whis|Anioł i nauczyciel Beerusa oraz Saiyan.|ki,czas
+Inne|Dragon Ball|bohater|Broly|Broly|Saiyanin o ogromnej sile i trudnej kontroli emocji.|ki,transformacje
+Inne|Dragon Ball|zloczynca|Zamasu|Zamasu|Niebezpieczny praktykant Kaioshinów z obsesją na punkcie ludzi.|ki,Moc Bogów
+Inne|Dragon Ball|zloczynca|Goku Black|Zamasu|Przeciwnik noszący ciało Goku w alternatywnej linii czasu.|ki,transformacje
+Inne|Dragon Ball|antybohater|Jiren|Jiren|Wojownik uniwersum 11 wyróżniający się nadludzką siłą.|ki,siła
+Inne|Dragon Ball|bohater|Android 16|Android 16|Pokojowo nastawiony android skonstruowany przez doktora Gero.|energia,siła
+Inne|Dragon Ball|postac|Chi-Chi|Chi-Chi|Żona Goku i matka Gohana oraz Gotena.|sztuki walki
+Inne|Transformers|bohater|Bumblebee|Bumblebee|Autobot i zwiadowca, często związany z ludzkimi przyjaciółmi.|transformacja
+Inne|Transformers|bohater|Ratchet|Ratchet|Lekarz i mechanik Autobotów.|naprawy,transformacja
+Inne|Transformers|bohater|Ironhide|Ironhide|Twardy wojownik i ochroniarz Autobotów.|broń,transformacja
+Inne|Transformers|bohater|Arcee|Arcee|Wojowniczka Autobotów o wielu wersjach animowanych i filmowych.|transformacja
+Inne|Transformers|bohater|Jazz|Jazz|Autobot o zamiłowaniu do ziemskiej kultury.|transformacja
+Inne|Transformers|bohater|Grimlock|Grimlock|Dowódca Dinobotów przybierający formę tyranozaura.|transformacja,siła
+Inne|Transformers|bohater|Wheeljack|Wheeljack|Inżynier i wynalazca Autobotów.|technologia
+Inne|Transformers|bohater|Ultra Magnus|Ultra Magnus|Dowódca i lojalny obrońca prawa Autobotów.|transformacja
+Inne|Transformers|bohater|Hot Rod|Rodimus Prime|Autobot, który w niektórych wersjach przejmuje przywództwo.|transformacja
+Inne|Transformers|zloczynca|Starscream|Starscream|Ambitny Deceptikon dążący do obalenia Megatrona.|lot,transformacja
+Inne|Transformers|zloczynca|Soundwave|Soundwave|Specjalista Deceptikonów od łączności i wywiadu.|robotyka
+Inne|Transformers|zloczynca|Shockwave|Shockwave|Deceptikon kierujący się bezwzględną logiką.|energia,technologia
+Inne|Transformers|zloczynca|Barricade|Barricade|Deceptikon często przybierający postać policyjnego pojazdu.|transformacja
+Inne|Transformers|zloczynca|Devastator|Devastator|Olbrzymia maszyna powstała z połączenia Constructiconów.|łączenie,siła
+Inne|Transformers|zloczynca|Unicron|Unicron|Kosmiczna istota pożerająca światy.|moc kosmiczna
+Inne|Transformers|postac|Primus|Primus|Istota powiązana z powstaniem Cybertronu.|moc kosmiczna
+Inne|Mortal Kombat|bohater|Raiden|Raiden|Bóg piorunów i obrońca Earthrealm w wielu ciągłościach.|pioruny,teleportacja
+Inne|Mortal Kombat|bohater|Sonya Blade|Sonya Blade|Żołnierka Special Forces walcząca w turniejach.|walka,broń
+Inne|Mortal Kombat|bohater|Johnny Cage|Johnny Cage|Gwiazdor filmowy i wojownik turniejowy.|sztuki walki
+Inne|Mortal Kombat|bohater|Kitana|Kitana|Księżniczka Edenii walcząca wachlarzami.|wachlarze,walka
+Inne|Mortal Kombat|antybohater|Mileena|Mileena|Wojowniczka o złożonej historii pochodzenia i cechach Tarkatan.|ostrza,walka
+Inne|Mortal Kombat|zloczynca|Shao Kahn|Shao Kahn|Tyran Outworld i przeciwnik Earthrealm.|młot,siła
+Inne|Mortal Kombat|zloczynca|Shang Tsung|Shang Tsung|Czarnoksiężnik pochłaniający dusze i zmieniający postacie.|magia,dusze
+Inne|Mortal Kombat|zloczynca|Quan Chi|Quan Chi|Nekromanta i manipulator stojący za wieloma tragediami.|nekromancja
+Inne|Mortal Kombat|bohater|Kung Lao|Kung Lao|Wojownik Shaolin wykorzystujący kapelusz jako broń.|kapelusz,walka
+Inne|Mortal Kombat|antybohater|Noob Saibot|Bi-Han|Mroczna inkarnacja jednego z dawnych Sub-Zero.|cień,teleportacja
+Inne|Mortal Kombat|bohater|Jax Briggs|Jackson Briggs|Żołnierz Special Forces z cybernetycznymi ramionami.|cybernetyka
+Inne|Mortal Kombat|bohater|Liu Kang Fire God|Liu Kang|Boska wersja Liu Kanga po zmianie struktury czasu.|ogień,Moc Bogów
+Inne|Naruto|bohater|Naruto Uzumaki|Naruto Uzumaki|Ninja marzący o byciu Hokage i gospodarzu Dziewięcioogoniastego.|chakra,klony
+Inne|Naruto|antybohater|Sasuke Uchiha|Sasuke Uchiha|Rywal Naruto naznaczony zagładą własnego klanu.|Sharingan,Chidori
+Inne|Naruto|bohater|Sakura Haruno|Sakura Haruno|Medyk-ninja o ogromnej sile.|medycyna,siła
+Inne|Naruto|bohater|Kakashi Hatake|Kakashi Hatake|Mentor Drużyny 7, sławny Kopiujący Ninja.|Sharingan,strategia
+Inne|Naruto|antybohater|Itachi Uchiha|Itachi Uchiha|Tragiczny shinobi, którego prawdziwe motywy długo pozostają tajemnicą.|Sharingan,genjutsu
+Inne|Naruto|zloczynca|Madara Uchiha|Madara Uchiha|Legendarny Uchiha związany z wizją globalnej iluzji.|Sharingan,chakra
+Inne|Naruto|zloczynca|Orochimaru|Orochimaru|Naukowiec shinobi dążący do nieśmiertelności.|węże,jutsu
+Inne|Naruto|antybohater|Gaara|Gaara|Kazekage panujący nad piaskiem, dawny wróg Naruto.|piasek
+Inne|Naruto|bohater|Hinata Hyuga|Hinata Hyuga|Kunoichi z klanu Hyuga posługująca się Byakuganem.|Byakugan,walka
+Inne|Naruto|bohater|Jiraiya|Jiraiya|Legendarny Sannin i mentor Naruto.|rasengan,żaby
+Inne|Naruto|bohater|Tsunade|Tsunade|Hokage i mistrzyni medycyny ninja.|medycyna,siła
+Inne|Naruto|zloczynca|Pain|Nagato|Przywódca Akatsuki walczący z użyciem Rinnegana.|Rinnegan
+Inne|Naruto|zloczynca|Obito Uchiha|Obito Uchiha|Shinobi, którego losy zmieniają bieg wielkiej wojny ninja.|Kamui,Sharingan
+Inne|Naruto|zloczynca|Kaguya Otsutsuki|Kaguya Otsutsuki|Pradawna istota o ogromnej mocy chakry.|wymiary,chakra
+Inne|One Piece|bohater|Monkey D. Luffy|Monkey D. Luffy|Kapitan Słomkowych marzący o zostaniu Królem Piratów.|Gum-Gum,Gear
+Inne|One Piece|bohater|Roronoa Zoro|Roronoa Zoro|Szermierz walczący trzema mieczami.|trzy miecze,Haki
+Inne|One Piece|bohater|Nami|Nami|Nawigatorka załogi Słomkowego Kapelusza.|nawigacja,pogoda
+Inne|One Piece|bohater|Sanji|Vinsmoke Sanji|Kucharz i wojownik opierający walkę na kopnięciach.|kopnięcia,Haki
+Inne|One Piece|bohater|Usopp|Usopp|Snajper i wynalazca w załodze Luffy'ego.|snajperstwo
+Inne|One Piece|bohater|Nico Robin|Nico Robin|Archeolożka potrafiąca wyhodować dodatkowe kończyny.|Hana Hana no Mi
+Inne|One Piece|bohater|Tony Tony Chopper|Tony Tony Chopper|Renifer-lekarz, który zjadł ludzki Diabelski Owoc.|transformacja,medycyna
+Inne|One Piece|bohater|Franky|Cutty Flam|Cyborg i cieśla okrętowy Słomkowych.|cybernetyka
+Inne|One Piece|bohater|Brook|Brook|Żywy szkielet i muzyk załogi.|szermierka,muzyka
+Inne|One Piece|bohater|Jinbe|Jinbe|Człowiek-ryba i mistrz Karate Ryboludzi.|walka,woda
+Inne|One Piece|zloczynca|Blackbeard|Marshall D. Teach|Piracki rywal Luffy'ego władający niezwykłymi owocami.|mrok,wstrząsy
+Inne|One Piece|antybohater|Shanks|Shanks|Cesarz Mórz i inspiracja dla Luffy'ego.|Haki,miecz
+Inne|One Piece|zloczynca|Kaido|Kaido|Potężny Cesarz Mórz zdolny zmieniać się w smoka.|smok,Haki
+Inne|One Piece|zloczynca|Big Mom|Charlotte Linlin|Piracka Cesarzowa manipulująca duszami.|dusze,siła
+Inne|One Piece|zloczynca|Doflamingo|Donquixote Doflamingo|Piracki tyran kontrolujący nici.|nici,Haki
+Inne|My Hero Academia|bohater|Deku|Izuku Midoriya|Uczeń Akademii U.A., dziedzic potęgi One For All.|One For All
+Inne|My Hero Academia|bohater|All Might|Toshinori Yagi|Symbol Pokoju i mentor Deku.|One For All
+Inne|My Hero Academia|antybohater|Bakugo|Katsuki Bakugo|Bohater o wybuchowych mocach i silnym charakterze.|eksplozje
+Inne|My Hero Academia|bohater|Shoto Todoroki|Shoto Todoroki|Uczeń władający lodem i ogniem.|lód,ogień
+Inne|My Hero Academia|bohater|Ochaco Uraraka|Ochaco Uraraka|Uczennica zdolna znosić grawitację dotykanych przedmiotów.|zerowa grawitacja
+Inne|My Hero Academia|zloczynca|Shigaraki|Tomura Shigaraki|Lider Ligi Złoczyńców z mocą rozkładu.|rozkład
+Inne|My Hero Academia|zloczynca|All For One|All For One|Potężny złoczyńca kradnący i rozdający moce.|kradzież mocy
+Inne|My Hero Academia|zloczynca|Dabi|Toya Todoroki|Antagonista władający niebieskimi płomieniami.|ogień
+Inne|My Hero Academia|zloczynca|Himiko Toga|Himiko Toga|Złoczyńczyni zdolna przybierać postać innych.|transformacja
+Inne|My Hero Academia|antybohater|Hawks|Keigo Takami|Bohater o czerwonych piórach i zdolności lotu.|lot,pióra
+Inne|One-Punch Man|bohater|Saitama|Saitama|Bohater zdolny pokonać niemal każdego przeciwnika jednym ciosem.|siła
+Inne|One-Punch Man|bohater|Genos|Genos|Cyborg i uczeń Saitamy.|cybernetyka,energia
+Inne|One-Punch Man|bohater|Tatsumaki|Tatsumaki|Potężna telekinetyczka, Tornado Grozy.|telekineza
+Inne|One-Punch Man|bohater|Bang|Silver Fang|Mistrz sztuk walki należący do Klasy S.|sztuki walki
+Inne|One-Punch Man|antybohater|Garou|Garou|Łowca bohaterów rozwijający niezwykłą siłę.|sztuki walki
+Inne|One-Punch Man|zloczynca|Boros|Boros|Kosmiczny wojownik poszukujący godnego rywala.|energia,siła
+Inne|Avatar|bohater|Aang|Aang|Ostatni mag powietrza, Avatar mający przywrócić równowagę.|żywioły,stan Avatara
+Inne|Avatar|bohater|Katara|Katara|Magini wody i przyjaciółka Aanga.|woda,leczenie
+Inne|Avatar|bohater|Sokka|Sokka|Wojownik bez magii, strateg z Południowego Plemienia Wody.|bumerang,strategia
+Inne|Avatar|bohater|Toph|Toph Beifong|Niewidoma mistrzyni magii ziemi i wynalazczyni magii metalu.|ziemia,metal
+Inne|Avatar|antybohater|Zuko|Zuko|Wygnany książę Narodu Ognia, który zmienia stronę konfliktu.|ogień,szermierka
+Inne|Avatar|zloczynca|Azula|Azula|Księżniczka władająca niebieskim ogniem i błyskawicami.|ogień,błyskawice
+Inne|Avatar|zloczynca|Fire Lord Ozai|Ozai|Tyraniczny władca Narodu Ognia.|ogień
+Inne|Avatar|bohater|Iroh|Iroh|Mądry wuj Zuko i dawny generał Narodu Ognia.|ogień
+Inne|Avatar|bohater|Avatar Korra|Korra|Następczyni Aanga, która mierzy się z przemianami świata.|żywioły,stan Avatara
+Inne|Avatar|antybohater|Asami Sato|Asami Sato|Inżynierka i sojuszniczka Korry.|technologia,walka
+Inne|Avatar|zloczynca|Amon|Noatak|Przywódca Równościowców ukrywający własne moce.|blokowanie magii
+Inne|Avatar|zloczynca|Zaheer|Zaheer|Rewolucyjny mag powietrza z Czerwonego Lotosu.|powietrze,lot
+Inne|Harry Potter|bohater|Harry Potter|Harry James Potter|Młody czarodziej znany jako Chłopiec, Który Przeżył.|magia,obrona
+Inne|Harry Potter|bohater|Hermione Granger|Hermiona Granger|Błyskotliwa czarodziejka i przyjaciółka Harry'ego.|magia,wiedza
+Inne|Harry Potter|bohater|Ron Weasley|Ron Weasley|Przyjaciel Harry'ego należący do rodziny Weasleyów.|magia,szachy
+Inne|Harry Potter|postac|Albus Dumbledore|Albus Dumbledore|Dyrektor Hogwartu i jeden z najpotężniejszych czarodziejów.|magia
+Inne|Harry Potter|antybohater|Severus Snape|Severus Snape|Nauczyciel eliksirów o skomplikowanej lojalności.|eliksiry,magia
+Inne|Harry Potter|zloczynca|Lord Voldemort|Tom Marvolo Riddle|Czarnoksiężnik dążący do nieśmiertelności.|czarna magia
+Inne|Harry Potter|zloczynca|Bellatrix Lestrange|Bellatrix Lestrange|Fanatyczna zwolenniczka Voldemorta.|czarna magia
+Inne|Harry Potter|antybohater|Draco Malfoy|Draco Malfoy|Rywal Harry'ego pochodzący z wpływowej rodziny.|magia
+Inne|Harry Potter|bohater|Sirius Black|Sirius Black|Ojciec chrzestny Harry'ego i dawny przyjaciel Jamesa Pottera.|magia,animagia
+Inne|Harry Potter|bohater|Remus Lupin|Remus Lupin|Nauczyciel obrony przed czarną magią i wilkołak.|magia,wilkołactwo
+Inne|Harry Potter|bohater|Minerva McGonagall|Minerva McGonagall|Profesorka transmutacji i opiekunka Gryffindoru.|transmutacja
+Inne|Harry Potter|bohater|Neville Longbottom|Neville Longbottom|Niepozorny uczeń, który wyrasta na odważnego obrońcę Hogwartu.|magia,zielarstwo
+Inne|Harry Potter|bohater|Luna Lovegood|Luna Lovegood|Niezależna uczennica Ravenclawu i przyjaciółka Harry'ego.|magia
+Inne|Harry Potter|bohater|Ginny Weasley|Ginny Weasley|Wybitna czarownica i późniejsza partnerka Harry'ego.|magia
+Inne|Harry Potter|postac|Hagrid|Rubeus Hagrid|Gajowy Hogwartu zakochany w fantastycznych stworzeniach.|opieka nad stworzeniami
+Inne|Harry Potter|zloczynca|Dolores Umbridge|Dolores Umbridge|Autorytarna urzędniczka Ministerstwa Magii.|magia,polityka
+Inne|Gry|bohater|Kratos|Kratos|Spartański wojownik i bóg wojny z serii God of War.|siła,topory
+Inne|Gry|bohater|Atreus|Loki|Syn Kratosa poszukujący swojej roli w nordyckich przepowiedniach.|łuk,magia
+Inne|Gry|bohater|Lara Croft|Lara Croft|Archeolożka i poszukiwaczka przygód.|łuk,broń
+Inne|Gry|bohater|Master Chief|John-117|Żołnierz Spartan-II walczący z zagrożeniami galaktycznymi.|pancerz,broń
+Inne|Gry|bohater|Doom Slayer|Doom Slayer|Bezwzględny pogromca demonów.|broń,siła
+Inne|Gry|bohater|Samus Aran|Samus Aran|Łowczyni nagród w zaawansowanym pancerzu.|pancerz,energia
+Inne|Gry|bohater|Link|Link|Hyliański bohater wyruszający ratować Hyrule.|miecz,łuk
+Inne|Gry|bohater|Zelda|Zelda|Księżniczka Hyrule, w niektórych wersjach obdarzona potężną magią.|magia
+Inne|Gry|zloczynca|Ganondorf|Ganondorf|Demoniczny przeciwnik Linka i Zeldy.|magia,siła
+Inne|Gry|bohater|Sonic the Hedgehog|Sonic|Niebieski jeż znany z superszybkiego biegu.|superszybkość
+Inne|Gry|bohater|Tails|Miles Prower|Lis o dwóch ogonach, genialny konstruktor i przyjaciel Sonica.|lot,technologia
+Inne|Gry|antybohater|Shadow the Hedgehog|Shadow|Tajemniczy jeż znający Chaos Control.|superszybkość,Chaos Control
+Inne|Gry|zloczynca|Doctor Eggman|Ivo Robotnik|Wynalazca i stały przeciwnik Sonica.|robotyka
+Inne|Gry|bohater|Mario|Mario|Hydraulik ratujący Królestwo Grzybów.|skoki,power-upy
+Inne|Gry|bohater|Luigi|Luigi|Brat Maria, uczestnik wielu wypraw do Nawiedzonego Dworu.|skoki,Poltergust
+Inne|Gry|bohater|Princess Peach|Peach|Księżniczka Królestwa Grzybów.|magia,power-upy
+Inne|Gry|zloczynca|Bowser|Bowser|Król Koopa i główny rywal Maria.|ogień,siła
+Inne|Gry|antybohater|Wario|Wario|Rywal Maria, poszukiwacz skarbów i antybohater.|siła
+Inne|Gry|bohater|Yoshi|Yoshi|Przyjazny dinozaur pomagający Mario.|połykanie,skoki
+Inne|Gry|bohater|Kirby|Kirby|Różowa istota kopiująca zdolności połkniętych przeciwników.|kopiowanie mocy
+Inne|Gry|bohater|Pikachu|Pikachu|Elektryczny Pokémon i słynny partner Asha.|elektryczność
+Inne|Gry|bohater|Ash Ketchum|Satoshi|Trener Pokémonów marzący o tytule mistrza.|trening,strategia
+Inne|Gry|bohater|Cloud Strife|Cloud Strife|Były żołnierz walczący ogromnym mieczem w Final Fantasy VII.|miecz,magia
+Inne|Gry|zloczynca|Sephiroth|Sephiroth|Legendarny SOLDIER i przeciwnik Clouda.|miecz,magia
+Inne|Gry|bohater|Jill Valentine|Jill Valentine|Agentka S.T.A.R.S. i bohaterka Resident Evil.|walka,broń
+Inne|Gry|bohater|Leon S. Kennedy|Leon Kennedy|Policjant i agent walczący z zagrożeniami biologicznymi.|broń,walka
+Inne|Gry|zloczynca|Albert Wesker|Albert Wesker|Antagonista Resident Evil związany z korporacją Umbrella.|siła,regeneracja
