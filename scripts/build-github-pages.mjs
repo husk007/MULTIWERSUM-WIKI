@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 
 const root=path.resolve(import.meta.dirname,'..');
 const src=(...p)=>path.join(root,'public',...p),out=(...p)=>path.join(root,'docs',...p);
-const assets=['app.js','enrichment.js','favicon.svg','patches.js','static-api.js','style.css','taxonomy.js'];
+const assets=['app.js','enrichment.js','favicon.svg','husk-logo.svg','patches.js','static-api.js','style.css','taxonomy.js'];
 const data=['enriched-profiles','enrichment-index.json','index.json','owner-edits.json','source-facts'];
 
 fs.mkdirSync(out(),{recursive:true});
