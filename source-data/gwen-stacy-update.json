@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-01",
+  "profiles": [
+    "gwen-stacy",
+    "gwen-classic"
+  ],
+  "newVariants": 9,
+  "expandedFilmVariants": 2,
+  "totalGwenVariants": 14,
+  "worlds": [
+    {
+      "name": "Spider-Gwen / Ghost-Spider",
+      "world": "Marvel, Ziemia-65",
+      "works": "Edge of Spider-Verse #2; Spider-Gwen"
+    },
+    {
+      "name": "Gwenom",
+      "world": "Ziemia-65, etap historii Gwen",
+      "works": "Spider-Gwen (2015), wątek Gwenom"
+    },
+    {
+      "name": "Gwen Stacy / Spider-Woman — kinowe Spider-Verse",
+      "world": "Animowane Spider-Verse Sony — filmowa Ziemia-65, odrębna od komiksowej Ziemi-65",
+      "works": "Spider-Man: Into the Spider-Verse (2018); Spider-Man: Across the Spider-Verse (2023)"
+    },
+    {
+      "name": "Gwen Stacy / Ghost-Spider — Marvel’s Spider-Man",
+      "world": "Marvel’s Spider-Man — ciągłość serialu z 2017 roku",
+      "works": "Marvel’s Spider-Man: Osborn Academy; Spider-Island, części 1–5; The Day Without Spider-Man"
+    },
+    {
+      "name": "Gwen Stacy / Ghost-Spider — Spidey i super-kumple",
+      "world": "Spidey and His Amazing Friends — osobna dziecięca ciągłość",
+      "works": "Spidey and His Amazing Friends; Meet Spidey and His Amazing Friends: Spidey Mystery; Stop Doc Ock!; The Spidey Team"
+    },
+    {
+      "name": "Gwen Stacy — Spider-Woman, żona Milesa",
+      "world": "Marvel — Ziemia-8; możliwa przyszłość, nie przesądzony los Gwen-65",
+      "works": "Spider-Man (2016) #14; Spider-Gwen (2015, druga seria) #18 i #31"
+    },
+    {
+      "name": "Gwen Stacy — klasyczne komiksy",
+      "world": "Marvel, Ziemia-616",
+      "works": "The Amazing Spider-Man #31; #90; #121–122"
+    },
+    {
+      "name": "Gwen Stacy — Niesamowity Spider-Man (Emma Stone)",
+      "world": "Filmy Marca Webba — The Amazing Spider-Man, odrębne od trylogii Raimiego",
+      "works": "The Amazing Spider-Man (2012); The Amazing Spider-Man 2 (2014)"
+    },
+    {
+      "name": "Gwen Stacy — Spider-Man 3 (Bryce Dallas Howard)",
+      "world": "Filmowa trylogia Sama Raimiego — osobna ciągłość",
+      "works": "Spider-Man 3 (2007)"
+    },
+    {
+      "name": "Gwen Stacy — The Spectacular Spider-Man",
+      "world": "The Spectacular Spider-Man — osobna ciągłość serialowa",
+      "works": "The Spectacular Spider-Man: Survival of the Fittest; Shear Strength; Final Curtain"
+    },
+    {
+      "name": "Gwen Stacy — Ultimate, pierwotna dziewczyna",
+      "world": "Marvel — Ziemia-1610; oryginalna Gwen przed historią klonu",
+      "works": "Ultimate Spider-Man (2000) #14; wątki śmierci Johna Stacy’ego i Carnage’a, w tym #62"
+    },
+    {
+      "name": "Gwen Stacy — Ultimate, kopia genetyczna / dawny Carnage",
+      "world": "Marvel — Ziemia-1610; ciało powstałe w Stacy Experiment",
+      "works": "Ultimate Spider-Man #98–105; #127–128; Ultimate Comics Spider-Man — Death of Spider-Man"
+    },
+    {
+      "name": "Gwen Stacy — Spider-Woman z Ziemi-617",
+      "world": "Marvel — Ziemia-617; odgałęzienie historii klasycznej Gwen",
+      "works": "Spider-Gwen (2015, druga seria) #29–31"
+    },
+    {
+      "name": "Gwen Stacy-Osborn / Mysterio — nowe Ultimate",
+      "world": "Ziemia-6160 — nowe Ultimate, odrębne od Ziemi-1610",
+      "works": "Ultimate Spider-Man (2024) #4–16, zwłaszcza #16"
+    }
+  ],
+  "userEdits": "Trwałe wpisy wiki_entries odczytano przed zmianą: brak rekordów. Zmiany dotyczą tylko źródłowych wariantów i aliasów dwóch kart; pozostałe pola zachowane."
+}
