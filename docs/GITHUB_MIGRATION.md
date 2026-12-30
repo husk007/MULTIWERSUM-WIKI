@@ -18,7 +18,7 @@ node scripts/build-github-pages.mjs
 node scripts/test-github-pages.mjs
 ```
 
-`ENRICHMENT_WORKFLOW.md` opisuje jeszcze publikację przez Sites. Zadanie uzupełniające treść musi zapisywać wyniki w tym repozytorium i odtwarzać `docs/`, inaczej nowe opracowania nie pojawią się na GitHub Pages.
+Cykliczne uzupełnianie treści opisuje `ENRICHMENT_WORKFLOW.md`: partia trafia jednym commitem na `main` razem z odtworzonym `docs/`.
 
 Ilustracje pozostają odnośnikami do zewnętrznych serwisów. Archiwa ZIP, pusta baza D1 i historia Git z Sites nie są częścią repozytorium.
 
